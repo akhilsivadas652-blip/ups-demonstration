@@ -1,0 +1,7 @@
+{
+  "name": "Solar-AC UPS Smart Monitor",
+  "description": "An advanced ECE diploma project monitoring dashboard for a hybrid UPS system featuring real-time solar/AC telemetry, battery management, and AI-powered efficiency insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
